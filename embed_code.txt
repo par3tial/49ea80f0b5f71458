@@ -1,0 +1,12 @@
+Video URL:
+https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/49ea80f0b5f71458/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/49ea80f0b5f71458/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/DgQp1rwM/Toonworld4all-That-Time-I-Got-Reincarnated-as-a-Slime-S03-E03-1080p-x265-10bit-WEB-DL-Multi-Audio-E.jpg
+
+Subtitles:
+  - eng (English [Forced]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/73e3c59b06ff7fbe_eng_0.ass
+  - eng (English [Full]): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/cc06863ca1ef2214_eng_1.ass
